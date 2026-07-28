@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated manuscript."
+title: "iPSC-CM Marker-Based Cell-Type Classifier"
+type: software
+version: 0.1.0
+date-released: 2026-07-28
+authors:
+  - family-names: "Qu"
+    given-names: "Huiqi"
+    affiliation: "Center for Applied Genomics, Children's Hospital of Philadelphia"
+    email: "quh@chop.edu"
+license: MIT
+keywords:
+  - single-cell RNA sequencing
+  - iPSC-derived cardiomyocytes
+  - cell-type annotation
+  - marker genes
+  - bioinformatics

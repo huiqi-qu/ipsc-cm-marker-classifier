@@ -1,0 +1,255 @@
+row_index,sample_id,matrix_level,cluster,true_label,predicted_label,confidence,score,runner_up,margin,correct
+1,1,gene,1,Inflammatory/stress-associated,Inflammatory/stress-associated,high,5.1107,Mesenchymal/stromal,0.7422,True
+2,1,gene,2,Neural/neuroectodermal,Unresolved,low,2.8836,Neural/neuroectodermal,0.09,False
+3,1,gene,3,Cardiomyocyte,Cardiomyocyte,high,7.5603,Cycling cardiomyocyte,0.8191,True
+5,1,gene,5,Melanocytic/retinal-like,Melanocytic/retinal-like,high,19.1198,Neural/neuroectodermal,0.9685,True
+6,1,gene,6,Cardiomyocyte,Smooth muscle/pericyte-like,moderate,3.4908,Cardiomyocyte,0.6446,False
+7,1,gene,7,Neural/neuroectodermal,Neural/neuroectodermal,high,11.9083,Cardiomyocyte,1.0,True
+8,1,gene,8,Epithelial-like,Epithelial-like,high,23.7203,Neural/neuroectodermal,0.9913,True
+9,1,gene,9,Cardiomyocyte,Cardiomyocyte,high,14.9188,Cycling/proliferating,1.0,True
+10,1,gene,10,Cycling/proliferating,Cycling/proliferating,high,16.8623,Cardiomyocyte,1.0,True
+11,1,gene,11,Mesenchymal/stromal,Mesenchymal/stromal,high,11.9528,Cycling/proliferating,0.916,True
+12,1,gene,12,Cardiomyocyte,Cardiomyocyte,high,7.3211,Cycling cardiomyocyte,0.9556,True
+13,1,gene,13,Cycling/proliferating,Cycling/proliferating,high,8.6194,Cycling cardiomyocyte,0.6959,True
+14,1,gene,14,Mesenchymal/stromal,Mesenchymal/stromal,low,2.9876,Neural/neuroectodermal,0.8724,True
+15,1,gene,15,Cardiomyocyte,Cardiomyocyte,high,8.3346,Cycling/proliferating,1.0,True
+17,1,gene,17,Epithelial-like,Epithelial-like,high,5.4452,Cycling/proliferating,0.9717,True
+18,1,gene,18,Neural/neuroectodermal,Neural/neuroectodermal,high,8.074,Cardiomyocyte,1.0,True
+19,1,gene,19,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,10.8639,Cardiomyocyte,1.0,True
+20,1,gene,20,Endothelial/vascular,Endothelial/vascular,high,21.2302,Cardiomyocyte,1.0,True
+21,1,gene,21,Neural/neuroectodermal,Neural/neuroectodermal,high,10.2556,Cardiomyocyte,1.0,True
+22,1,transcript,0,Mesenchymal/stromal,Mesenchymal/stromal,high,8.7136,Inflammatory/stress-associated,0.9571,True
+23,1,transcript,1,Mesenchymal/stromal,Neural/neuroectodermal,high,5.5371,Mesenchymal/stromal,0.5244,False
+24,1,transcript,2,Cardiomyocyte,Cardiomyocyte,high,11.3444,Cycling cardiomyocyte,0.8459,True
+25,1,transcript,3,Melanocytic/retinal-like,Melanocytic/retinal-like,high,19.4942,Neural/neuroectodermal,0.9409,True
+26,1,transcript,4,Neural/neuroectodermal,Neural/neuroectodermal,high,8.982,Cardiomyocyte,1.0,True
+27,1,transcript,5,Mesenchymal/stromal,Mesenchymal/stromal,high,12.396,Cycling/proliferating,0.9396,True
+28,1,transcript,6,Cardiomyocyte,Unresolved,low,1.4954,Smooth muscle/pericyte-like,0.2514,False
+30,1,transcript,8,Cycling/proliferating,Cycling/proliferating,high,17.5283,Neural/neuroectodermal,0.9964,True
+31,1,transcript,9,Cycling/proliferating,Cycling/proliferating,high,9.8993,Cycling cardiomyocyte,0.5447,True
+32,1,transcript,10,Cardiomyocyte,Cardiomyocyte,high,14.7954,Cycling/proliferating,1.0,True
+33,1,transcript,11,Epithelial-like,Epithelial-like,high,21.0005,Neural/neuroectodermal,0.9866,True
+34,1,transcript,12,Epithelial-like,Epithelial-like,moderate,4.8786,Cycling/proliferating,0.8969,True
+35,1,transcript,13,Cardiomyocyte,Cardiomyocyte,high,5.8412,Cycling cardiomyocyte,0.8502,True
+37,1,transcript,15,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,moderate,3.5947,Cardiomyocyte,1.0,True
+38,1,transcript,16,Endothelial/vascular,Endothelial/vascular,high,14.6976,Cardiomyocyte,1.0,True
+39,1,transcript,17,Neural/neuroectodermal,Neural/neuroectodermal,high,10.2008,Cardiomyocyte,1.0,True
+40,2,gene,0,Neural/neuroectodermal,Neural/neuroectodermal,high,5.9545,Cardiomyocyte,1.0,True
+41,2,gene,1,Cardiomyocyte,Cardiomyocyte,high,5.0166,Cycling/proliferating,1.0,True
+42,2,gene,2,Inflammatory/stress-associated,Inflammatory/stress-associated,moderate,3.3227,Neural/neuroectodermal,0.4705,True
+43,2,gene,3,Mesenchymal/stromal,Mesenchymal/stromal,high,5.0794,Inflammatory/stress-associated,0.7569,True
+44,2,gene,4,Epithelial-like,Epithelial-like,moderate,3.6669,Cycling/proliferating,0.9812,True
+45,2,gene,5,Epithelial-like,Epithelial-like,high,14.0191,Neural/neuroectodermal,0.9881,True
+46,2,gene,6,Cardiomyocyte,Cardiomyocyte,high,12.4523,Cycling/proliferating,1.0,True
+47,2,gene,7,Mesenchymal/stromal,Mesenchymal/stromal,high,13.0225,Cycling/proliferating,0.9518,True
+49,2,gene,9,Cycling/proliferating,Unresolved,low,0.2265,Cycling cardiomyocyte,-0.4503,False
+50,2,gene,10,Neural/neuroectodermal,Neural/neuroectodermal,high,6.7264,Cardiomyocyte,1.0,True
+51,2,gene,11,Melanocytic/retinal-like,Melanocytic/retinal-like,high,17.2847,Neural/neuroectodermal,0.9522,True
+53,2,gene,13,Cycling/proliferating,Cycling/proliferating,high,5.732,Inflammatory/stress-associated,0.5085,True
+54,2,gene,14,Mesenchymal/stromal,Unresolved,low,1.7059,Epithelial-like,0.8385,False
+55,2,gene,15,Cycling/proliferating,Cycling/proliferating,high,7.9808,Cycling cardiomyocyte,0.7433,True
+57,2,gene,17,Cardiomyocyte,Unresolved,low,0.3089,Melanocytic/retinal-like,0.0776,False
+58,2,gene,18,Mesenchymal/stromal,Mesenchymal/stromal,high,7.0609,Inflammatory/stress-associated,0.8284,True
+59,2,gene,19,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,8.885,Cardiomyocyte,1.0,True
+60,2,gene,20,Endothelial/vascular,Endothelial/vascular,high,20.0359,Cardiomyocyte,1.0,True
+61,2,transcript,0,Neural/neuroectodermal,Neural/neuroectodermal,high,5.3566,Cardiomyocyte,1.0,True
+62,2,transcript,1,Cardiomyocyte,Cardiomyocyte,moderate,4.7656,Cycling cardiomyocyte,0.8152,True
+63,2,transcript,2,Inflammatory/stress-associated,Neural/neuroectodermal,low,3.8357,Inflammatory/stress-associated,0.1788,False
+64,2,transcript,3,Mesenchymal/stromal,Mesenchymal/stromal,high,6.9167,Inflammatory/stress-associated,0.7735,True
+65,2,transcript,4,Epithelial-like,Epithelial-like,low,1.9023,Cardiomyocyte,1.0,True
+66,2,transcript,5,Cardiomyocyte,Cardiomyocyte,high,13.1629,Cycling/proliferating,1.0,True
+67,2,transcript,6,Epithelial-like,Epithelial-like,high,15.6226,Neural/neuroectodermal,0.9869,True
+68,2,transcript,7,Neural/neuroectodermal,Neural/neuroectodermal,high,8.3889,Cardiomyocyte,1.0,True
+69,2,transcript,8,Cycling/proliferating,Cycling/proliferating,high,8.7069,Inflammatory/stress-associated,0.9769,True
+70,2,transcript,9,Mesenchymal/stromal,Mesenchymal/stromal,high,12.3778,Cycling cardiomyocyte,0.9506,True
+72,2,transcript,11,Cycling/proliferating,Cycling/proliferating,high,7.1409,Epithelial-like,0.8566,True
+73,2,transcript,12,Melanocytic/retinal-like,Melanocytic/retinal-like,high,14.0454,Neural/neuroectodermal,0.9865,True
+74,2,transcript,13,Cardiomyocyte,Cardiomyocyte,high,6.8494,Cycling/proliferating,1.0,True
+77,2,transcript,16,Cycling/proliferating,Cycling/proliferating,high,7.5886,Cycling cardiomyocyte,0.7815,True
+78,2,transcript,17,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,11.1737,Cardiomyocyte,1.0,True
+79,2,transcript,18,Endothelial/vascular,Endothelial/vascular,high,10.5025,Cardiomyocyte,1.0,True
+80,3,gene,0,Inflammatory/stress-associated,Mesenchymal/stromal,moderate,7.0926,Inflammatory/stress-associated,0.251,False
+81,3,gene,1,Mesenchymal/stromal,Unresolved,low,1.5198,Neural/neuroectodermal,0.7864,False
+82,3,gene,2,Mesenchymal/stromal,Neural/neuroectodermal,moderate,4.3063,Inflammatory/stress-associated,0.4036,False
+83,3,gene,3,Cardiomyocyte,Cardiomyocyte,high,6.4213,Cycling cardiomyocyte,0.8521,True
+85,3,gene,5,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,11.8444,Cardiomyocyte,0.8914,True
+86,3,gene,6,Smooth muscle/pericyte-like,Unresolved,low,0.7461,Mesenchymal/stromal,0.4659,False
+87,3,gene,7,Mesenchymal/stromal,Mesenchymal/stromal,high,12.8339,Cycling/proliferating,0.8876,True
+88,3,gene,8,Cycling/proliferating,Cycling/proliferating,high,16.4264,Cycling cardiomyocyte,0.9783,True
+89,3,gene,9,Cardiomyocyte,Cardiomyocyte,moderate,4.0005,Cycling/proliferating,1.0,True
+90,3,gene,10,Cardiomyocyte,Cardiomyocyte,low,2.6067,Smooth muscle/pericyte-like,0.964,True
+92,3,gene,12,Cardiomyocyte,Cardiomyocyte,high,16.3001,Cycling/proliferating,1.0,True
+93,3,gene,13,Cycling/proliferating,Cycling/proliferating,high,9.2714,Cycling cardiomyocyte,0.9006,True
+94,3,gene,14,Cycling/proliferating,Cycling/proliferating,high,12.9245,Cardiomyocyte,1.0,True
+95,3,gene,15,Neural/neuroectodermal,Neural/neuroectodermal,low,2.191,Inflammatory/stress-associated,0.1353,True
+96,3,gene,16,Endothelial/vascular,Endothelial/vascular,high,21.7135,Neural/neuroectodermal,0.9969,True
+97,3,gene,17,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,6.4445,Cardiomyocyte,1.0,True
+98,3,transcript,0,Inflammatory/stress-associated,Inflammatory/stress-associated,high,7.2715,Mesenchymal/stromal,0.7708,True
+99,3,transcript,1,Mesenchymal/stromal,Mesenchymal/stromal,moderate,3.1836,Neural/neuroectodermal,0.9176,True
+100,3,transcript,2,Mesenchymal/stromal,Neural/neuroectodermal,low,2.0846,Mesenchymal/stromal,0.2406,False
+101,3,transcript,3,Cardiomyocyte,Cardiomyocyte,high,11.3174,Cycling/proliferating,1.0,True
+102,3,transcript,4,Mesenchymal/stromal,Mesenchymal/stromal,high,14.8892,Cycling/proliferating,0.9146,True
+103,3,transcript,5,Cardiomyocyte,Smooth muscle/pericyte-like,low,2.4577,Cardiomyocyte,0.5491,False
+104,3,transcript,6,Cardiomyocyte,Unresolved,low,1.7827,Cycling/proliferating,1.0,False
+106,3,transcript,8,Cycling/proliferating,Cycling/proliferating,high,19.2088,Cardiomyocyte,1.0,True
+107,3,transcript,9,Neural/neuroectodermal,Unresolved,low,0.5429,Mesenchymal/stromal,0.248,False
+108,3,transcript,10,Cycling/proliferating,Cycling/proliferating,high,16.3442,Neural/neuroectodermal,0.9907,True
+109,3,transcript,11,Cycling/proliferating,Cycling/proliferating,high,8.7438,Cycling cardiomyocyte,0.9184,True
+110,3,transcript,12,Endothelial/vascular,Endothelial/vascular,high,20.5873,Cardiomyocyte,1.0,True
+111,3,transcript,13,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,moderate,3.4551,Cardiomyocyte,1.0,True
+112,3,transcript,14,Neural/neuroectodermal,Neural/neuroectodermal,low,2.3302,Mesenchymal/stromal,0.2454,True
+113,4,gene,0,Neural/neuroectodermal,Neural/neuroectodermal,moderate,5.1067,Inflammatory/stress-associated,0.3461,True
+114,4,gene,1,Mesenchymal/stromal,Mesenchymal/stromal,low,2.401,Neural/neuroectodermal,0.1641,True
+115,4,gene,2,Mesenchymal/stromal,Mesenchymal/stromal,high,9.1491,Inflammatory/stress-associated,0.5814,True
+116,4,gene,3,Cardiomyocyte,Cardiomyocyte,high,6.7378,Cycling cardiomyocyte,0.8367,True
+117,4,gene,4,Cycling/proliferating,Cycling/proliferating,high,11.0562,Cardiomyocyte,1.0,True
+118,4,gene,5,Mesenchymal/stromal,Mesenchymal/stromal,high,16.7118,Cycling/proliferating,0.9617,True
+119,4,gene,6,Mesenchymal/stromal,Mesenchymal/stromal,moderate,3.5736,Cardiomyocyte,0.9479,True
+120,4,gene,7,Neural/neuroectodermal,Neural/neuroectodermal,high,10.8453,Cardiomyocyte,1.0,True
+122,4,gene,9,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,18.6088,Neural/neuroectodermal,0.9952,True
+123,4,gene,10,Cardiomyocyte,Cardiomyocyte,high,11.7574,Cycling/proliferating,1.0,True
+125,4,gene,12,Epithelial-like,Epithelial-like,high,23.6302,Neural/neuroectodermal,0.9871,True
+126,4,gene,13,Cycling/proliferating,Cycling/proliferating,high,7.4351,Cycling cardiomyocyte,0.7092,True
+127,4,gene,14,Mesenchymal/stromal,Mesenchymal/stromal,moderate,3.4048,Inflammatory/stress-associated,0.9277,True
+128,4,gene,15,Cycling/proliferating,Mesenchymal/stromal,high,8.8411,Cycling/proliferating,0.461,False
+130,4,gene,17,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,10.5507,Cardiomyocyte,1.0,True
+131,4,gene,18,Melanocytic/retinal-like,Melanocytic/retinal-like,high,18.9527,Neural/neuroectodermal,0.9454,True
+132,4,gene,19,Neural/neuroectodermal,Neural/neuroectodermal,high,9.038,Cardiomyocyte,1.0,True
+133,4,gene,20,Endothelial/vascular,Endothelial/vascular,high,24.6469,Cardiomyocyte,1.0,True
+134,4,gene,21,Inflammatory/stress-associated,Unresolved,low,1.2138,Inflammatory/stress-associated,0.5597,False
+135,4,transcript,0,Neural/neuroectodermal,Neural/neuroectodermal,moderate,4.9447,Inflammatory/stress-associated,0.4559,True
+136,4,transcript,1,Mesenchymal/stromal,Neural/neuroectodermal,low,2.944,Mesenchymal/stromal,0.4152,False
+137,4,transcript,2,Mesenchymal/stromal,Mesenchymal/stromal,high,11.6402,Inflammatory/stress-associated,0.7329,True
+138,4,transcript,3,Cardiomyocyte,Cardiomyocyte,high,8.6504,Cycling cardiomyocyte,0.9582,True
+139,4,transcript,4,Cycling/proliferating,Cycling/proliferating,high,12.1988,Neural/neuroectodermal,0.9958,True
+140,4,transcript,5,Mesenchymal/stromal,Mesenchymal/stromal,high,12.048,Cycling/proliferating,0.9603,True
+141,4,transcript,6,Neural/neuroectodermal,Neural/neuroectodermal,high,12.9837,Cardiomyocyte,1.0,True
+142,4,transcript,7,Cycling/proliferating,Cycling/proliferating,high,10.6634,Cycling cardiomyocyte,0.9656,True
+143,4,transcript,8,Cardiomyocyte,Cardiomyocyte,high,5.92,Cycling/proliferating,1.0,True
+145,4,transcript,10,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,15.6876,Cardiomyocyte,0.985,True
+146,4,transcript,11,Cardiomyocyte,Cardiomyocyte,high,12.2221,Cycling/proliferating,1.0,True
+147,4,transcript,12,Epithelial-like,Epithelial-like,high,22.8135,Neural/neuroectodermal,0.9856,True
+148,4,transcript,13,Cycling/proliferating,Mesenchymal/stromal,high,9.1608,Cycling/proliferating,0.6384,False
+149,4,transcript,14,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,12.8652,Cardiomyocyte,1.0,True
+150,4,transcript,15,Melanocytic/retinal-like,Melanocytic/retinal-like,high,18.5993,Neural/neuroectodermal,0.9863,True
+152,4,transcript,17,Neural/neuroectodermal,Neural/neuroectodermal,high,8.1354,Cardiomyocyte,1.0,True
+153,4,transcript,18,Endothelial/vascular,Endothelial/vascular,high,15.8207,Cardiomyocyte,1.0,True
+154,4,transcript,19,Cycling/proliferating,Cycling/proliferating,high,5.4617,Mesenchymal/stromal,0.827,True
+155,5,gene,0,Inflammatory/stress-associated,Unresolved,low,3.8011,Neural/neuroectodermal,0.119,False
+156,5,gene,1,Neural/neuroectodermal,Neural/neuroectodermal,low,1.9127,Mesenchymal/stromal,0.1813,True
+157,5,gene,2,Cycling/proliferating,Cycling/proliferating,high,13.418,Neural/neuroectodermal,0.9943,True
+158,5,gene,3,Cardiomyocyte,Cardiomyocyte,moderate,3.045,Cycling/proliferating,1.0,True
+159,5,gene,4,Mesenchymal/stromal,Mesenchymal/stromal,high,8.614,Inflammatory/stress-associated,0.7614,True
+160,5,gene,5,Mesenchymal/stromal,Mesenchymal/stromal,high,17.4946,Cycling/proliferating,0.9437,True
+163,5,gene,8,Cardiomyocyte,Cardiomyocyte,high,15.7593,Cycling/proliferating,1.0,True
+164,5,gene,9,Cardiomyocyte,Cardiomyocyte,moderate,4.9974,Cycling/proliferating,1.0,True
+165,5,gene,10,Cardiomyocyte,Cycling/proliferating,low,2.8038,Cycling cardiomyocyte,0.3524,False
+166,5,gene,11,Epithelial-like,Epithelial-like,high,17.6116,Neural/neuroectodermal,0.9888,True
+167,5,gene,12,Neural/neuroectodermal,Neural/neuroectodermal,high,8.4857,Cardiomyocyte,1.0,True
+168,5,gene,13,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,11.4691,Cardiomyocyte,1.0,True
+169,5,gene,14,Mesenchymal/stromal,Unresolved,low,1.7582,Cycling/proliferating,0.7489,False
+170,5,gene,15,Endothelial/vascular,Endothelial/vascular,high,21.1371,Cardiomyocyte,1.0,True
+171,5,transcript,0,Neural/neuroectodermal,Neural/neuroectodermal,low,4.8835,Inflammatory/stress-associated,0.1753,True
+172,5,transcript,1,Mesenchymal/stromal,Neural/neuroectodermal,moderate,3.348,Mesenchymal/stromal,0.3119,False
+173,5,transcript,2,Cycling/proliferating,Cycling/proliferating,high,13.1066,Cardiomyocyte,1.0,True
+174,5,transcript,3,Cardiomyocyte,Cardiomyocyte,high,6.5698,Cycling cardiomyocyte,0.9439,True
+175,5,transcript,4,Mesenchymal/stromal,Mesenchymal/stromal,high,9.968,Inflammatory/stress-associated,0.8513,True
+176,5,transcript,5,Mesenchymal/stromal,Mesenchymal/stromal,high,11.4486,Endothelial/vascular,0.9127,True
+179,5,transcript,8,Cycling cardiomyocyte,Cycling/proliferating,moderate,7.6348,Cycling cardiomyocyte,0.21,False
+180,5,transcript,9,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,19.2602,Neural/neuroectodermal,0.9535,True
+181,5,transcript,10,Cardiomyocyte,Cardiomyocyte,high,7.7908,Cycling/proliferating,1.0,True
+182,5,transcript,11,Epithelial-like,Unresolved,low,1.5942,Mesenchymal/stromal,0.6301,False
+183,5,transcript,12,Epithelial-like,Epithelial-like,high,20.5303,Neural/neuroectodermal,0.9863,True
+184,5,transcript,13,Neural/neuroectodermal,Neural/neuroectodermal,high,8.1039,Cardiomyocyte,1.0,True
+185,5,transcript,14,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,11.1038,Cardiomyocyte,1.0,True
+186,6,gene,0,Cardiomyocyte,Cardiomyocyte,high,8.0392,Cycling/proliferating,1.0,True
+188,6,gene,2,Mesenchymal/stromal,Unresolved,low,0.843,Neural/neuroectodermal,0.0666,False
+189,6,gene,3,Mesenchymal/stromal,Mesenchymal/stromal,moderate,4.7158,Inflammatory/stress-associated,0.7901,True
+190,6,gene,4,Inflammatory/stress-associated,Inflammatory/stress-associated,moderate,3.7466,Neural/neuroectodermal,0.2342,True
+191,6,gene,5,Mesenchymal/stromal,Mesenchymal/stromal,high,5.9592,Smooth muscle/pericyte-like,0.9008,True
+192,6,gene,6,Cycling/proliferating,Cycling/proliferating,high,13.8011,Cardiomyocyte,1.0,True
+193,6,gene,7,Cardiomyocyte,Cardiomyocyte,high,11.6685,Cycling/proliferating,1.0,True
+194,6,gene,8,Mesenchymal/stromal,Mesenchymal/stromal,high,10.711,Cycling/proliferating,0.9239,True
+195,6,gene,9,Cardiomyocyte,Unresolved,low,1.1736,Cycling/proliferating,1.0,False
+196,6,gene,10,Cycling/proliferating,Cycling/proliferating,high,14.5869,Cycling cardiomyocyte,0.9719,True
+197,6,gene,11,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,20.1727,Neural/neuroectodermal,0.9756,True
+198,6,gene,12,Cycling/proliferating,Cycling/proliferating,high,6.6443,Cycling cardiomyocyte,0.7507,True
+199,6,gene,13,Mesenchymal/stromal,Mesenchymal/stromal,moderate,4.3897,Inflammatory/stress-associated,0.6833,True
+200,6,gene,14,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,8.3657,Cardiomyocyte,1.0,True
+201,6,gene,15,Endothelial/vascular,Endothelial/vascular,high,11.9097,Cardiomyocyte,1.0,True
+202,6,transcript,0,Neural/neuroectodermal,Neural/neuroectodermal,high,5.2539,Mesenchymal/stromal,0.5762,True
+203,6,transcript,1,Mesenchymal/stromal,Mesenchymal/stromal,high,8.0003,Inflammatory/stress-associated,0.7387,True
+204,6,transcript,2,Cardiomyocyte,Cardiomyocyte,high,5.5779,Cycling/proliferating,1.0,True
+205,6,transcript,3,Cycling/proliferating,Cycling/proliferating,high,14.1174,Neural/neuroectodermal,0.9962,True
+206,6,transcript,4,Cardiomyocyte,Cardiomyocyte,high,7.9859,Cycling/proliferating,1.0,True
+207,6,transcript,5,Mesenchymal/stromal,Mesenchymal/stromal,high,8.3656,Smooth muscle/pericyte-like,0.9006,True
+208,6,transcript,6,Mesenchymal/stromal,Mesenchymal/stromal,high,9.6754,Smooth muscle/pericyte-like,0.8966,True
+209,6,transcript,7,Mesenchymal/stromal,Unresolved,low,0.4217,Cardiomyocyte,1.0,False
+210,6,transcript,8,Cardiomyocyte,Cardiomyocyte,high,5.6251,Cycling/proliferating,1.0,True
+211,6,transcript,9,Cardiomyocyte,Cardiomyocyte,high,9.5752,Cycling/proliferating,1.0,True
+212,6,transcript,10,Cycling/proliferating,Cycling/proliferating,high,13.3443,Neural/neuroectodermal,0.9886,True
+213,6,transcript,11,Cardiomyocyte,Cardiomyocyte,low,2.1317,Neural/neuroectodermal,0.93,True
+214,6,transcript,12,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,10.036,Neural/neuroectodermal,0.9366,True
+215,6,transcript,13,Neural/neuroectodermal,Neural/neuroectodermal,low,2.4825,Mesenchymal/stromal,0.2919,True
+216,6,transcript,14,Cycling/proliferating,Cycling/proliferating,high,9.0586,Cycling cardiomyocyte,0.9174,True
+217,6,transcript,15,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,6.2535,Cardiomyocyte,1.0,True
+218,6,transcript,16,Neural/neuroectodermal,Unresolved,low,1.7591,Mesenchymal/stromal,0.2736,False
+219,6,transcript,17,Endothelial/vascular,Endothelial/vascular,high,12.3614,Cardiomyocyte,1.0,True
+221,7,gene,1,Mesenchymal/stromal,Mesenchymal/stromal,moderate,3.7864,Inflammatory/stress-associated,0.2854,True
+222,7,gene,2,Cardiomyocyte,Cardiomyocyte,high,9.4191,Cycling cardiomyocyte,0.8301,True
+223,7,gene,3,Cardiomyocyte,Cardiomyocyte,high,7.7899,Cycling cardiomyocyte,0.9537,True
+224,7,gene,4,Cardiomyocyte,Cardiomyocyte,high,5.8156,Mesenchymal/stromal,0.8803,True
+225,7,gene,5,Mesenchymal/stromal,Mesenchymal/stromal,high,17.2971,Cycling/proliferating,0.9481,True
+226,7,gene,6,Cardiomyocyte,Cardiomyocyte,low,2.5867,Smooth muscle/pericyte-like,0.9616,True
+227,7,gene,7,Cycling/proliferating,Cycling/proliferating,high,12.9097,Cardiomyocyte,1.0,True
+228,7,gene,8,Mesenchymal/stromal,Unresolved,low,1.3864,Neural/neuroectodermal,0.1785,False
+231,7,gene,11,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,13.828,Cardiomyocyte,0.9909,True
+232,7,gene,12,Cardiomyocyte,Cardiomyocyte,high,7.758,Cycling/proliferating,1.0,True
+233,7,gene,13,Neural/neuroectodermal,Epithelial-like,moderate,9.8771,Neural/neuroectodermal,0.3367,False
+234,7,gene,14,Cycling/proliferating,Cycling/proliferating,high,13.8737,Cycling cardiomyocyte,0.9687,True
+235,7,gene,15,Cycling/proliferating,Cycling/proliferating,high,5.5054,Mesenchymal/stromal,0.5027,True
+236,7,gene,16,Endothelial/vascular,Endothelial/vascular,high,12.7311,Cardiomyocyte,1.0,True
+237,7,gene,17,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,12.6053,Cardiomyocyte,1.0,True
+239,7,transcript,1,Cardiomyocyte,Cardiomyocyte,high,12.9303,Cycling cardiomyocyte,0.9734,True
+240,7,transcript,2,Cardiomyocyte,Cardiomyocyte,high,9.7211,Cycling/proliferating,1.0,True
+241,7,transcript,3,Mesenchymal/stromal,Mesenchymal/stromal,high,6.5598,Smooth muscle/pericyte-like,0.8739,True
+243,7,transcript,5,Inflammatory/stress-associated,Mesenchymal/stromal,low,5.6015,Inflammatory/stress-associated,0.1865,False
+244,7,transcript,6,Cardiomyocyte,Cardiomyocyte,moderate,4.8469,Cycling/proliferating,1.0,True
+245,7,transcript,7,Cycling/proliferating,Cycling/proliferating,high,13.5288,Cardiomyocyte,1.0,True
+246,7,transcript,8,Neural/neuroectodermal,Unresolved,low,1.1365,Mesenchymal/stromal,0.747,False
+247,7,transcript,9,Mesenchymal/stromal,Neural/neuroectodermal,moderate,3.0925,Mesenchymal/stromal,0.3312,False
+248,7,transcript,10,Cycling/proliferating,Cycling/proliferating,moderate,4.3942,Cycling cardiomyocyte,0.9244,True
+249,7,transcript,11,Neural/neuroectodermal,Smooth muscle/pericyte-like,moderate,3.2236,Neural/neuroectodermal,0.7208,False
+250,7,transcript,12,Mesenchymal/stromal,Mesenchymal/stromal,high,9.6644,Smooth muscle/pericyte-like,0.8965,True
+251,7,transcript,13,Neural/neuroectodermal,Neural/neuroectodermal,low,2.9598,Cardiomyocyte,1.0,True
+252,7,transcript,14,Endothelial/vascular,Endothelial/vascular,high,16.6671,Cardiomyocyte,1.0,True
+253,7,transcript,15,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,9.1516,Cardiomyocyte,1.0,True
+254,8,gene,0,Inflammatory/stress-associated,Inflammatory/stress-associated,high,5.2223,Mesenchymal/stromal,0.5869,True
+255,8,gene,1,Mesenchymal/stromal,Neural/neuroectodermal,moderate,3.2806,Mesenchymal/stromal,0.2433,False
+256,8,gene,2,Neural/neuroectodermal,Mesenchymal/stromal,moderate,3.7685,Inflammatory/stress-associated,0.8844,False
+257,8,gene,3,Mesenchymal/stromal,Mesenchymal/stromal,high,14.149,Cycling/proliferating,0.9233,True
+258,8,gene,4,Cardiomyocyte,Cardiomyocyte,high,6.9257,Cycling/proliferating,1.0,True
+259,8,gene,5,Cardiomyocyte,Cardiomyocyte,high,14.9201,Cycling cardiomyocyte,0.9749,True
+260,8,gene,6,Smooth muscle/pericyte-like,Smooth muscle/pericyte-like,high,17.009,Mesenchymal/stromal,0.7887,True
+261,8,gene,7,Cycling/proliferating,Cycling/proliferating,high,13.9905,Neural/neuroectodermal,0.9966,True
+262,8,gene,8,Cycling/proliferating,Cycling/proliferating,high,11.297,Cardiomyocyte,1.0,True
+264,8,gene,10,Cardiomyocyte,Cardiomyocyte,high,6.6932,Cycling cardiomyocyte,0.9502,True
+265,8,gene,11,Neural/neuroectodermal,Melanocytic/retinal-like,high,8.4255,Cycling/proliferating,0.7127,False
+267,8,gene,13,Inflammatory/stress-associated,Inflammatory/stress-associated,moderate,3.3816,Melanocytic/retinal-like,0.9388,True
+268,8,gene,14,Epithelial-like,Epithelial-like,high,23.289,Neural/neuroectodermal,0.99,True
+269,8,gene,15,Mesenchymal/stromal,Mesenchymal/stromal,low,2.6318,Neural/neuroectodermal,0.9143,True
+270,8,gene,16,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,12.5185,Cardiomyocyte,1.0,True
+271,8,transcript,0,Mesenchymal/stromal,Unresolved,low,6.8853,Inflammatory/stress-associated,0.005,False
+272,8,transcript,1,Neural/neuroectodermal,Unresolved,low,3.7533,Mesenchymal/stromal,0.0776,False
+273,8,transcript,2,Mesenchymal/stromal,Mesenchymal/stromal,high,12.3681,Smooth muscle/pericyte-like,0.9003,True
+274,8,transcript,3,Cardiomyocyte,Cardiomyocyte,high,11.7775,Cycling/proliferating,1.0,True
+275,8,transcript,4,Cycling/proliferating,Cycling/proliferating,high,13.1253,Cardiomyocyte,1.0,True
+276,8,transcript,5,Neural/neuroectodermal,Unresolved,low,1.4751,Mesenchymal/stromal,0.7517,False
+277,8,transcript,6,Cycling/proliferating,Cycling/proliferating,high,11.7586,Epithelial-like,0.9951,True
+278,8,transcript,7,Inflammatory/stress-associated,Inflammatory/stress-associated,moderate,4.6267,Melanocytic/retinal-like,0.9018,True
+279,8,transcript,8,Neural/neuroectodermal,Unresolved,low,1.4308,Neural/neuroectodermal,0.0337,False
+280,8,transcript,9,Cardiomyocyte,Cardiomyocyte,high,5.7117,Cycling cardiomyocyte,0.7077,True
+281,8,transcript,10,Epithelial-like,Epithelial-like,high,22.5999,Neural/neuroectodermal,0.9871,True
+282,8,transcript,11,Cardiomyocyte,Cardiomyocyte,high,6.2244,Cycling/proliferating,1.0,True
+283,8,transcript,12,Hepatic/visceral endoderm-like,Unresolved,low,1.7071,Inflammatory/stress-associated,0.8599,False
+284,8,transcript,13,Hepatic/visceral endoderm-like,Hepatic/visceral endoderm-like,high,10.445,Cardiomyocyte,1.0,True
