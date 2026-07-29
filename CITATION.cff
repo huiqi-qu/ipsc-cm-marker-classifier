@@ -5,10 +5,7 @@ type: software
 version: 0.1.0
 date-released: 2026-07-28
 authors:
-  - family-names: "Qu"
-    given-names: "Huiqi"
-    affiliation: "Center for Applied Genomics, Children's Hospital of Philadelphia"
-    email: "quh@chop.edu"
+  - TBA
 license: MIT
 keywords:
   - single-cell RNA sequencing
