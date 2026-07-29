@@ -4,8 +4,9 @@ title: "iPSC-CM Marker-Based Cell-Type Classifier"
 type: software
 version: 0.1.0
 date-released: 2026-07-28
-authors:
-  - TBA
+# authors:
+#   - family-names: "TBA"
+#     given-names: "TBA"
 license: MIT
 keywords:
   - single-cell RNA sequencing
