@@ -121,7 +121,7 @@ python -m unittest discover -s tests -v
 
 ## Citation
 
-Citation metadata for Huiqi Qu is provided in `CITATION.cff`. When applicable, also cite the associated manuscript and the biological reference studies above.
+Citation metadata for this work is provided in `CITATION.cff`. When applicable, also cite the associated manuscript and the biological reference studies above.
 
 ## License
 
